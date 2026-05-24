@@ -1,0 +1,7 @@
+{
+    "name": "dep/dep-g3pu0vvb7z",
+    "description": "Dependent test project",
+    "require": {
+        "sunnynath/laravel-release-manager": "*"
+    }
+}
